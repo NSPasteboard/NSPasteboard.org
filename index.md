@@ -82,6 +82,7 @@ These applications support all or some of the universal and/or proprietary ident
 |Maccy |https://github.com/p0deje/Maccy ||
 |Paste |https://pasteapp.io/ ||
 |PopChar |https://www.ergonis.com/products/popcharx/ |3|
+|Repaste |https://dejal.com/repaste/ ||
 |TextExpander |https://textexpander.com/ ||
 |TypeIt4Me |https://typeit4me.com/ ||
 |Typinator |https://www.ergonis.com/products/typinator/ |3|
